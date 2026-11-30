@@ -35,18 +35,23 @@ devbox_asdf_plugins:
     versions: [3.5a]
   # neovim plugin dependencies
   - name: nodejs
+    # renovate: datasource=node-version depName=nodejs versioning=node stripV
     versions: [26.13.1]
   - name: coursier
     versions: [2.1.24]
   - name: golang
+    # renovate: datasource=golang-version depName=golang
     versions: [1.25.4]
   - name: rust
+    # renovate: datasource=github-tags depName=rust-lang/rust
     versions: [1.86.0]
   # tmux plugin dependencies
   # tmux-cpu-mem-info
   - name: cmake
+    # renovate: datasource=github-tags depName=Kitware/CMake stripV
     versions: [4.0.3]
   - name: python
+    # renovate: datasource=python-version depName=python
     versions: [3.11.13]
   # opencode ai coding agent
   - name: opencode
