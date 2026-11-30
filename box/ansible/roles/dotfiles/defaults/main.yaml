@@ -8,4 +8,4 @@ devbox_user: mrzzy
 devbox_user_home: /home/mrzzy
 
 # git revision of dotfiles to install
-devbox_dotfiles_rev: 2c095b3ea8a698d5fb21c8f40f8070263123d64c
+devbox_dotfiles_rev: 45eab62717289ccc4cfb0f0241e2de168153ccc6
