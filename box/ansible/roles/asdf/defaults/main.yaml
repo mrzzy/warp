@@ -36,7 +36,7 @@ devbox_asdf_plugins:
   # neovim plugin dependencies
   - name: nodejs
     # renovate: datasource=node-version depName=nodejs versioning=node stripV
-    versions: [26.13.1]
+    versions: [22.15.0]
   - name: coursier
     versions: [2.1.24]
   - name: golang
