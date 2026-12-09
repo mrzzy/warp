@@ -52,7 +52,7 @@ devbox_asdf_plugins:
     versions: [4.0.3]
   - name: python
     # renovate: datasource=python-version depName=python
-    versions: [3.11.13]
+    versions: [3.15.3]
   # opencode ai coding agent
   - name: opencode
     git_url: https://github.com/bitfrost/asdf-opencode
