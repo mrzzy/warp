@@ -84,6 +84,8 @@
     - gdb
     # sqlite3 client
     - sqlite3
+    # postgres client
+    - postgres-client
     # graph visualisation
     - graphviz
     # csv,tsv,json,yaml data tool
